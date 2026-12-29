@@ -1,0 +1,34 @@
+{
+ "repo": "5500-slovenia-apis-for-agents-by-agentpopulation",
+ "title": "Slovenia API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 5592,
+ "unique_urls": 5592,
+ "services": 15,
+ "formats": {
+  "json": 5592
+ },
+ "categories": {
+  "Statistics & Economy": 4880,
+  "Government & Open Data": 572,
+  "Navigation & Geo/Maps": 140
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `SI` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Slovenia_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 5592
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
